@@ -5,3 +5,4 @@ Meeting times for developing code:
 - After lab Tuesdays ---> Foreign Key Discussion with Haydar
 - Scrum Meeting Thursday
 
+Discussed about taking ownership of issues
