@@ -1,5 +1,6 @@
 Meeting minutes:
 
+- Sprint Retrospective discussion will be included in this meeting
 - Go over add migrations // updating database
 - Go over product entity creation and perform brief code review
 - Discuss assignment 4
